@@ -1,3 +1,4 @@
+name: DnsMasq
 services:
   engine:
     build:
@@ -9,7 +10,7 @@ services:
         target: /etc/dnsmasq.d/
         read_only: true
     working_dir: /var/tmp
-    restart: on-failure
+    restart: always
     ports:
       - "127.0.0.1:53:53/udp"
       - "127.0.0.1:53:53/tcp"
