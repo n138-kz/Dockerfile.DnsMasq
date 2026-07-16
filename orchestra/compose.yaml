@@ -38,6 +38,18 @@ services:
       - "${LISTEN_ADDRESS_V6_2:-::1}:53:53/tcp"
       - "${LISTEN_ADDRESS_V6_3:-::1}:53:53/udp"
       - "${LISTEN_ADDRESS_V6_3:-::1}:53:53/tcp"
+      - "${LISTEN_ADDRESS_V6_4:-::1}:53:53/udp"
+      - "${LISTEN_ADDRESS_V6_4:-::1}:53:53/tcp"
+      - "${LISTEN_ADDRESS_V6_5:-::1}:53:53/udp"
+      - "${LISTEN_ADDRESS_V6_5:-::1}:53:53/tcp"
+      - "${LISTEN_ADDRESS_V6_6:-::1}:53:53/udp"
+      - "${LISTEN_ADDRESS_V6_6:-::1}:53:53/tcp"
+      - "${LISTEN_ADDRESS_V6_7:-::1}:53:53/udp"
+      - "${LISTEN_ADDRESS_V6_7:-::1}:53:53/tcp"
+      - "${LISTEN_ADDRESS_V6_8:-::1}:53:53/udp"
+      - "${LISTEN_ADDRESS_V6_8:-::1}:53:53/tcp"
+      - "${LISTEN_ADDRESS_V6_9:-::1}:53:53/udp"
+      - "${LISTEN_ADDRESS_V6_9:-::1}:53:53/tcp"
 networks:
   default:
     enable_ipv6: true
